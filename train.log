@@ -1,0 +1,32 @@
+update   20  mean reward  -4.69  baseline  -4.75     32s
+update   40  mean reward  -4.89  baseline  -4.80     57s
+update   60  mean reward  -4.73  baseline  -4.77     84s
+update   80  mean reward  -4.81  baseline  -4.80    108s
+update  100  mean reward  -4.38  baseline  -4.65    130s
+update  120  mean reward  -4.55  baseline  -4.75    155s
+update  140  mean reward  -5.00  baseline  -4.73    179s
+update  160  mean reward  -4.53  baseline  -4.73    205s
+update  180  mean reward  -4.72  baseline  -4.66    227s
+update  200  mean reward  -4.62  baseline  -4.61    248s
+update  220  mean reward  -4.28  baseline  -4.48    274s
+update  240  mean reward  -4.52  baseline  -4.48    296s
+update  260  mean reward  -4.33  baseline  -4.44    324s
+update  280  mean reward  -4.59  baseline  -4.48    349s
+update  300  mean reward  -4.42  baseline  -4.40    372s
+update  320  mean reward  -4.31  baseline  -4.38    395s
+update  340  mean reward  -4.36  baseline  -4.39    418s
+update  360  mean reward  -4.31  baseline  -4.45    445s
+update  380  mean reward  -4.53  baseline  -4.46    471s
+update  400  mean reward  -4.62  baseline  -4.47    495s
+{
+  "words": 8506,
+  "test_targets": 1701,
+  "random_consistent": {
+    "win_rate": 0.9236,
+    "mean_guesses": 4.713
+  },
+  "rl_agent_greedy": {
+    "win_rate": 0.97,
+    "mean_guesses": 4.335
+  }
+}

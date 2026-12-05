@@ -1,0 +1,12 @@
+{
+  "words": 8506,
+  "test_targets": 1701,
+  "random_consistent": {
+    "win_rate": 0.9236,
+    "mean_guesses": 4.713
+  },
+  "rl_agent_greedy": {
+    "win_rate": 0.97,
+    "mean_guesses": 4.335
+  }
+}
